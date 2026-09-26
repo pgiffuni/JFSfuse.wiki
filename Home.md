@@ -1,4 +1,4 @@
-# JFS Documentation
+# JFS for FUSE Documentation
 
 ## Overview
 
@@ -653,7 +653,6 @@ Future JFSfuse documentation should add dedicated pages for:
 * [ ] DTree format and algorithms
 * [ ] Directory entry format
 * [ ] Extended attributes
-* [ ] ACLs
 * [ ] Symbolic links
 * [ ] Sparse files
 * [ ] Journaling format
@@ -662,7 +661,6 @@ Future JFSfuse documentation should add dedicated pages for:
 * [ ] JFS error handling
 * [ ] Linux JFS compatibility
 * [ ] FreeBSD FUSE integration
-* [ ] FUSE ioctl support
 * [ ] JFS filesystem limits
 * [ ] `jfsck` design
 * [ ] `newjfs` filesystem creation
